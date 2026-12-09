@@ -18,6 +18,12 @@ dependencies {
     implementation(project(":task03"))
     implementation(project(":task04"))
     implementation(project(":task05"))
+    implementation(project(":task06"))
+    implementation(project(":task07"))
+    implementation(project(":task08"))
+    implementation(project(":task09"))
+    implementation(project(":task10"))
+    implementation(project(":task11"))
 }
 
 subprojects {

@@ -11,6 +11,12 @@ TITLES = {
     "task03": "03 · Разобрать заказы",
     "task04": "04 · Один чек",
     "task05": "05 · Не считай лишнего",
+    "task06": "06 · Афиша по твоему правилу",
+    "task07": "07 · Метки для бейджей",
+    "task08": "08 · Маршруты по дням",
+    "task09": "09 · Повторные успехи",
+    "task10": "10 · Пик посещаемости",
+    "task11": "11 · Первое свободное окно",
 }
 
 
@@ -69,7 +75,7 @@ def render(module, directory, test_exit_code="0"):
 
 def main():
     if len(sys.argv) != 2 or sys.argv[1] not in TITLES:
-        raise SystemExit("Укажите задачу: task01 … task05")
+        raise SystemExit("Укажите задачу: task01 … task11")
     module = sys.argv[1]
     text, success = render(module, Path(module, "build/test-results/test"), os.environ.get("TEST_EXIT_CODE", "0"))
     print(text, end="")

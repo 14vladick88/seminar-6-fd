@@ -33,6 +33,18 @@ jobs:
             title: '04 · Один чек'
           - task: task05
             title: '05 · Не считай лишнего'
+          - task: task06
+            title: '06 · Афиша по твоему правилу'
+          - task: task07
+            title: '07 · Метки для бейджей'
+          - task: task08
+            title: '08 · Маршруты по дням'
+          - task: task09
+            title: '09 · Повторные успехи'
+          - task: task10
+            title: '10 · Пик посещаемости'
+          - task: task11
+            title: '11 · Первое свободное окно'
     steps:
       - name: Получить код
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
